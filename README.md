@@ -14,8 +14,12 @@ The universal DMG supports Apple silicon and Intel Macs. For iPhone, iPad and Ap
 
 <!-- solis:releases -->
 
-## [Solis 1.0.6 (74)](https://github.com/MasonBeverly/lumavista-downloads/releases/tag/v1.0.6-build74) · 2027-01-01
+## [Solis 1.0.7 (75)](https://github.com/MasonBeverly/lumavista-downloads/releases/tag/v1.0.7-build75) · 2027-01-01
 
+- **Mac 更新提醒**　官网下载的 Mac 版默认自动检查更新。可在设置中关闭自动检查，也可随时手动检查。
+- **Mac 下载与安装分开进行**　点击下载后，关闭窗口也能继续下载，在设置中可查看进度。校验通过后，可选择立即安装并重启，或稍后安装。
+- **逐台设备开启 iCloud 同步**　iCloud 和自动同步默认关闭。请在需要同步的设备上分别开启。应用进入后台前会保存尚未写入的偏好设置。
+- **我的追更**　在短剧账号的“我的追更”中，可按剧名筛选，或直接取消追更。
 - **短剧追更与分季下载**　搜索时可查看同系列其他季，提前预约新剧。在 iPhone、iPad 和 Mac 上，还能按季批量下载，分集保存或合并成一个视频。
 - **实时字幕与语音翻译**　播放时可翻译字幕或语音，调整译文位置和显示时间。可用选项取决于片源、设备和翻译服务。
 - **音乐播放与线路**　可在每台设备上单独启用内置音乐适配器，默认关闭。音乐详情页会记住选择的网络线路，后台播放时减少了不必要的歌词刷新。
@@ -27,6 +31,10 @@ The universal DMG supports Apple silicon and Intel Macs. For iPhone, iPad and Ap
 <details>
 <summary>English release notes</summary>
 
+- **Mac update reminders**　The website edition checks for updates automatically. Turn checks off in Settings or check manually at any time.
+- **Choose when to install on Mac**　Start the download when you are ready. You can close the window and follow progress in Settings. After verification, install and restart now or wait until later.
+- **Choose which devices sync**　iCloud and automatic sync are off by default. Enable them on each device you want to sync. Pending changes to preferences are saved before the app goes into the background.
+- **My Follows**　Open My Follows in your short drama account to find a series by title or stop following it.
 - **Short drama seasons**　Find related seasons and reserve upcoming dramas. On iPhone, iPad and Mac, download entire seasons as separate episodes or one video.
 - **Live translation**　Translate subtitles or speech during playback and adjust the position and timing. Available options depend on the stream, device and translation service.
 - **Music playback**　Opt in to the built-in music adapter on each device. Music detail pages remember your network route, and the player skips unnecessary background lyric updates.
@@ -45,18 +53,6 @@ The universal DMG supports Apple silicon and Intel Macs. For iPhone, iPad and Ap
 - **恢复 iCloud 同步权限**　iPhone、iPad 和 Apple TV 的签名包现已包含同步订阅、收藏和偏好设置所需的 iCloud 权限。请在各设备上登录同一 Apple 账户。
 - **Apple TV 同步状态**　即使暂时无法同步，你也可以在 Apple TV 的设置中查看 iCloud 状态和详情。
 - **下载与安装方式**　Mac 通用 DMG 支持 Apple 芯片和 Intel 机型。IPA 仅供存档，无法直接安装。iPhone、iPad 和 Apple TV 请在开放后通过 TestFlight 安装。
-
-**English**
-
-- **iCloud permissions restored**　The signed builds for iPhone, iPad and Apple TV now include the iCloud permissions needed to sync subscriptions, favorites and preferences. Use the same Apple Account on each device.
-- **iCloud status on Apple TV**　The iCloud section stays visible in Settings even when sync is unavailable.
-- **Downloads and installation**　The universal DMG supports Apple silicon and Intel Macs. The IPAs are archives only. For iPhone, iPad and Apple TV, use TestFlight when available.
-
-</details>
-
-<details>
-<summary>Solis 1.0.5 (72) · 2026-12-26 · 流光视界更名为 Solis</summary>
-
 - **流光视界更名为 Solis**　应用采用全新图标，主题和弹窗样式更加统一。
 - **短剧**　在设置中开启短剧后，可选集、切换清晰度，并从上次的位置继续观看。
 - **Stremio 扩展**　自行添加扩展服务后，可浏览目录、搜索影片和匹配字幕。
@@ -66,6 +62,9 @@ The universal DMG supports Apple silicon and Intel Macs. For iPhone, iPad and Ap
 
 **English**
 
+- **iCloud permissions restored**　The signed builds for iPhone, iPad and Apple TV now include the iCloud permissions needed to sync subscriptions, favorites and preferences. Use the same Apple Account on each device.
+- **iCloud status on Apple TV**　The iCloud section stays visible in Settings even when sync is unavailable.
+- **Downloads and installation**　The universal DMG supports Apple silicon and Intel Macs. The IPAs are archives only. For iPhone, iPad and Apple TV, use TestFlight when available.
 - **Introducing Solis**　LumaVista is now Solis, with a new icon and updated themes.
 - **Short dramas**　Enable Short Dramas to choose episodes and quality and resume where you stopped.
 - **Stremio add-ons**　Add your own provider to browse catalogs, search titles and find subtitles.
@@ -80,17 +79,6 @@ The universal DMG supports Apple silicon and Intel Macs. For iPhone, iPad and Ap
 
 - **全新流光主题**　iPhone、iPad、Mac 和 Apple TV 使用统一的棱镜标志、启动动画和细线导航图标。
 - **启动与搜索修复**　修复 IPA 更换应用标识重新签名后可能发生的启动闪退。热门搜索有内容时才显示，助手和悬浮球默认关闭。
-
-**English**
-
-- **A new look for Solis**　The new prism logo, animated launch screen and fine-line navigation icons share the same colors across iPhone, iPad, Mac and Apple TV.
-- **Startup and search fixes**　Fixed a startup crash after re-signing an IPA with a different app ID. Trending searches appear only when results are available. The assistant and its floating button are off by default.
-
-</details>
-
-<details>
-<summary>Solis 1.0.4 (69) · 2026-12-12 · 视频与离线播放</summary>
-
 - **视频与离线播放**　短视频使用专用播放器。可以切换剧集或片源，并在离线时继续观看已下载的视频。
 - **发现与已保存结果**　离线时可重新打开上次的精选推荐。切换季或相关推荐时，已加载的详情会保留。
 - **音乐与正在播放**　全屏播放器加入随声音变化的视觉效果。切换音乐频道和音质共用同一套处理流程。
@@ -98,6 +86,8 @@ The universal DMG supports Apple silicon and Intel Macs. For iPhone, iPad and Ap
 
 **English**
 
+- **A new look for Solis**　The new prism logo, animated launch screen and fine-line navigation icons share the same colors across iPhone, iPad, Mac and Apple TV.
+- **Startup and search fixes**　Fixed a startup crash after re-signing an IPA with a different app ID. Trending searches appear only when results are available. The assistant and its floating button are off by default.
 - **Video and offline playback**　Open short videos in a dedicated player, switch episodes or sources, and resume downloaded videos offline.
 - **Discover and saved results**　Reopen your last featured lineup offline. Switch seasons and recommendations while keeping already loaded details available.
 - **Music and Now Playing**　The full player adds audio-reactive visuals. Channel and quality changes use the same switching flow.
@@ -181,6 +171,8 @@ The universal DMG supports Apple silicon and Intel Macs. For iPhone, iPad and Ap
 - **新版应用图标与启动动画**　iPhone、iPad、Mac 和 Apple TV 启动时直接播放新版动画，并采用新版默认图标。
 - **优化 iPad 横竖屏布局**　调整设置首页和子页面的边距，选集布局与 iPhone 对齐。
 - **改进 Mac 播放与菜单栏操作**　播放器选集使用液态玻璃，关闭播放器后可再次打开播放。菜单栏跟随所选图标，根据音乐或视频显示操作，并可打开主窗口或退出应用。
+- **首个公开版本**　Mac 通用 ZIP 已通过公证，支持 Apple 芯片和 Intel。当时的未签名 IPA 已下架，请参照当前安装指南。
+- **Mac 选季和选集采用液态玻璃**　季列表加载时保持位置，选集面板支持切换排序。
 
 **English**
 
@@ -188,17 +180,6 @@ The universal DMG supports Apple silicon and Intel Macs. For iPhone, iPad and Ap
 - **New icon and launch animation**　iPhone, iPad, Mac, and Apple TV open directly into the new launch animation and use the updated default icon.
 - **More consistent iPad layouts**　Adjust the spacing in Settings and its subpages, and bring the episode picker in line with the iPhone layout.
 - **Mac playback and menu bar controls**　The episode picker uses Liquid Glass, and playback can be restarted after closing the player. The menu bar follows the selected app icon, shows controls for music or video, and can reopen the main window or quit the app.
-
-</details>
-
-<details>
-<summary>Solis 1.0.0 (63) · 2026-11-21 · 首个公开版本</summary>
-
-- **首个公开版本**　Mac 通用 ZIP 已通过公证，支持 Apple 芯片和 Intel。当时的未签名 IPA 已下架，请参照当前安装指南。
-- **Mac 选季和选集采用液态玻璃**　季列表加载时保持位置，选集面板支持切换排序。
-
-**English**
-
 - **First public release**　The notarized Mac ZIP runs on Apple silicon and Intel. The original unsigned IPAs have been withdrawn. See the current installation guide.
 - **Liquid Glass season and episode pickers on Mac**　Season options remain in place while loading. The episode picker supports changing the sort order.
 
